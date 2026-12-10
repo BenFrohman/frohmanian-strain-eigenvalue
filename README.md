@@ -1,7 +1,7 @@
 # Strain-tensor eigenvalue decomposition
 
 [![Lean build and kernel check](https://github.com/BenFrohman/frohmanian-strain-eigenvalue/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/BenFrohman/frohmanian-strain-eigenvalue/actions/workflows/lean.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24121987.svg)](https://doi.org/10.5281/zenodo.24121987)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24810606.svg)](https://doi.org/10.5281/zenodo.24810606)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-7068-3718)
 
 Author: Benjamin Stanley Frohman
