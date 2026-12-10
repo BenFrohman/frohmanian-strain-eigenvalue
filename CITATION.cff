@@ -33,3 +33,10 @@ abstract: >-
   the L^∞ strain norm would require further hypotheses that remain open.
   No claim is made about the Clay Navier–Stokes problem.
   A kernel check is not a PDE or physical proof.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24083477
+    description: 'Zenodo concept DOI (all versions): Strain-Tensor Eigenvalue Decomposition and Intermediate Alignment in 3D Navier–Stokes'
+  - type: doi
+    value: 10.5281/zenodo.24810606
+    description: 'Zenodo current version v6.1 (2026-12-03): Strain-Tensor Eigenvalue Decomposition and Intermediate Alignment in 3D Navier–Stokes'
